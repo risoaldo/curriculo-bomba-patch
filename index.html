@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOMBA PATCH DEV — Risoaldo Nóbrega</title>
+  <meta name="description" content="Currículo online interativo estilo Bomba Patch / Winning Eleven PS2 — Risoaldo Nóbrega, Desenvolvedor Front-End." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Oswald:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&family=VT323&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Efeitos CRT -->
+  <div class="crt-vignette" aria-hidden="true"></div>
+  <div class="crt-scanlines" aria-hidden="true"></div>
+  <div class="crt-flicker" aria-hidden="true"></div>
+
+  <!-- Fundo decorativo com o "menu central" do jogo -->
+  <div class="menu-backdrop" aria-hidden="true">
+    <div class="menu-box">
+      <div class="menu-title">Time da casa</div>
+      <ul class="menu-items">
+        <li class="active">▸ Iniciar partida</li>
+        <li>Config. rápida</li>
+        <li>Config. Auto</li>
+        <li>Config. Manual</li>
+        <li class="menu-checkbox">☐ Menu Topo não é exibido</li>
+      </ul>
+      <p class="menu-hint">
+        Muda automaticamente a ordem dos jogadores do oponente baseado na condição do jogo?
+      </p>
+    </div>
+  </div>
+
+  <!-- =====================  HEADER  ===================== -->
+  <header class="top-bar">
+    <div class="top-deco left"></div>
+    <div class="logo-wrap">
+      <div class="logo-row">
+        <span class="logo-bomba">BOMBA</span>
+        <span class="logo-patch">
+          <span class="patch-text">PATCH</span>
+          <span class="patch-paw">🐾</span>
+        </span>
+      </div>
+      <div class="logo-subrow">
+        <span class="logo-dev">CURRÍCULO DEV</span>
+      </div>
+      <p class="tagline">100% atualizado · pronto pra contratar</p>
+    </div>
+    <div class="top-deco right"></div>
+  </header>
+
+  <!-- =====================  BIO BAR  ===================== -->
+  <section class="bio-bar" aria-label="Informações do jogador">
+    <div class="bio-cell">
+      <span class="bio-label">Jogador</span>
+      <span class="bio-value" id="bioName">Risoaldo Nóbrega</span>
+    </div>
+    <div class="bio-cell">
+      <span class="bio-label">Posição</span>
+      <span class="bio-value" id="bioRole">Front-End Dev</span>
+    </div>
+    <div class="bio-cell">
+      <span class="bio-label">Overall</span>
+      <span class="bio-value bio-overall"><span id="bioOverall">89</span></span>
+    </div>
+    <div class="bio-cell">
+      <span class="bio-label">Status</span>
+      <span class="bio-value bio-status">
+        <span class="status-dot"></span><span id="bioStatus">Disponível</span>
+      </span>
+    </div>
+  </section>
+
+  <!-- =====================  PAINÉIS  ===================== -->
+  <main class="teams-container" id="teamsContainer">
+
+    <!-- ============== PAINEL 1: FRONT-END FC (TITULAR) ============== -->
+    <section class="team-panel theme-blue" data-panel="0" tabindex="0">
+      <div class="team-head">
+        <div class="team-crest crest-blue">
+          <svg viewBox="0 0 40 40" width="28" height="28" aria-hidden="true">
+            <polygon points="20,2 38,14 32,36 8,36 2,14" fill="#0e1f3a" stroke="#e8c760" stroke-width="1.6"/>
+            <text x="20" y="26" text-anchor="middle" font-family="Press Start 2P" font-size="13" fill="#e8c760">F</text>
+          </svg>
+        </div>
+        <h3 class="team-name">Front-End <span>FC</span></h3>
+        <span class="panel-badge">TITULAR</span>
+      </div>
+
+      <div class="formation-bar">
+        <span class="btn-hint hint-l">L2</span>
+        <span class="formation-label">4-3-2</span>
+        <span class="btn-hint hint-r">R2</span>
+      </div>
+
+      <div class="mini-field" data-field="front"></div>
+
+      <div class="field-footer">
+        <span class="mov-label">Movimentos<span class="mov-tag mov-ma">MA</span></span>
+      </div>
+
+      <div class="list-tabs">
+        <span class="btn-hint hint-l active">L1</span>
+        <span class="tab-label">Escalação Titular</span>
+        <span class="btn-hint hint-r">R1</span>
+      </div>
+
+      <ul class="skill-list" data-list="0">
+        <li data-skill="html" tabindex="-1">
+          <span class="player-num">1</span>
+          <span class="player-name">HTML5</span>
+          <span class="player-pos pos-gk">GOL</span>
+        </li>
+        <li data-skill="css" tabindex="-1">
+          <span class="player-num">4</span>
+          <span class="player-name">CSS3</span>
+          <span class="player-pos pos-cb">ZAC</span>
+        </li>
+        <li data-skill="responsivo" tabindex="-1">
+          <span class="player-num">3</span>
+          <span class="player-name">Responsividade</span>
+          <span class="player-pos pos-cb">ZAC</span>
+        </li>
+        <li data-skill="git" tabindex="-1">
+          <span class="player-num">13</span>
+          <span class="player-name">Git / GitHub</span>
+          <span class="player-pos pos-rb">LD</span>
+        </li>
+        <li data-skill="js" tabindex="-1">
+          <span class="player-num">2</span>
+          <span class="player-name">JavaScript</span>
+          <span class="player-pos pos-lb">LE</span>
+        </li>
+        <li data-skill="ts" tabindex="-1">
+          <span class="player-num">20</span>
+          <span class="player-name">TypeScript</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="react" tabindex="-1">
+          <span class="player-num">10</span>
+          <span class="player-name">React.js</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="uxui" tabindex="-1">
+          <span class="player-num">8</span>
+          <span class="player-name">UX / UI</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="apis" tabindex="-1">
+          <span class="player-num">9</span>
+          <span class="player-name">APIs REST</span>
+          <span class="player-pos pos-cf">CA</span>
+        </li>
+      </ul>
+
+      <div class="panel-cursor">&#9654;</div>
+    </section>
+
+    <!-- ============== PAINEL 2: BACK-END BENCH (RESERVAS) ============== -->
+    <section class="team-panel theme-red" data-panel="1" tabindex="0">
+      <div class="team-head">
+        <div class="team-crest crest-red">
+          <svg viewBox="0 0 40 40" width="28" height="28" aria-hidden="true">
+            <circle cx="20" cy="20" r="17" fill="#2a0606" stroke="#f0c040" stroke-width="1.8"/>
+            <text x="20" y="26" text-anchor="middle" font-family="Press Start 2P" font-size="13" fill="#f0c040">B</text>
+          </svg>
+        </div>
+        <h3 class="team-name">Back-End <span>Bench</span></h3>
+        <span class="panel-badge badge-bench">RESERVAS</span>
+      </div>
+
+      <div class="formation-bar">
+        <span class="btn-hint hint-l">L2</span>
+        <span class="formation-label">Banco de Reservas</span>
+        <span class="btn-hint hint-r">R2</span>
+      </div>
+
+      <div class="mini-field" data-field="back"></div>
+
+      <div class="field-footer">
+        <span class="mov-label">Movimentos<span class="mov-tag mov-fa">FA</span></span>
+      </div>
+
+      <div class="list-tabs">
+        <span class="btn-hint hint-l active">L1</span>
+        <span class="tab-label">Entram no 2º tempo</span>
+        <span class="btn-hint hint-r">R1</span>
+      </div>
+
+      <ul class="skill-list" data-list="1">
+        <li data-skill="node" tabindex="-1">
+          <span class="player-num">12</span>
+          <span class="player-name">Node.js</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="java" tabindex="-1">
+          <span class="player-num">15</span>
+          <span class="player-name">Java</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="spring" tabindex="-1">
+          <span class="player-num">16</span>
+          <span class="player-name">Spring Boot</span>
+          <span class="player-pos pos-dmf">VOL</span>
+        </li>
+        <li data-skill="go" tabindex="-1">
+          <span class="player-num">17</span>
+          <span class="player-name">Go</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="laravel" tabindex="-1">
+          <span class="player-num">18</span>
+          <span class="player-name">Laravel (PHP)</span>
+          <span class="player-pos pos-mf">MLD</span>
+        </li>
+        <li data-skill="sql" tabindex="-1">
+          <span class="player-num">5</span>
+          <span class="player-name">SQL</span>
+          <span class="player-pos pos-cb">ZAC</span>
+        </li>
+        <li data-skill="rest" tabindex="-1">
+          <span class="player-num">19</span>
+          <span class="player-name">REST API</span>
+          <span class="player-pos pos-cf">CA</span>
+        </li>
+        <li data-skill="deploy" tabindex="-1">
+          <span class="player-num">14</span>
+          <span class="player-name">Deploy</span>
+          <span class="player-pos pos-rb">LD</span>
+        </li>
+        <li data-skill="agil" tabindex="-1">
+          <span class="player-num">21</span>
+          <span class="player-name">Metodologia Ágil</span>
+          <span class="player-pos pos-mf">MLE</span>
+        </li>
+      </ul>
+
+      <div class="panel-cursor">&#9654;</div>
+    </section>
+
+    <!-- ============== PAINEL 3: CAREER CLUB ============== -->
+    <section class="team-panel theme-gold" data-panel="2" tabindex="0">
+      <div class="team-head">
+        <div class="team-crest crest-gold">
+          <svg viewBox="0 0 40 40" width="28" height="28" aria-hidden="true">
+            <path d="M20 3 L36 14 L30 36 L10 36 L4 14 Z" fill="#1a2a10" stroke="#f2d24a" stroke-width="1.6"/>
+            <text x="20" y="26" text-anchor="middle" font-family="Press Start 2P" font-size="13" fill="#f2d24a">C</text>
+          </svg>
+        </div>
+        <h3 class="team-name">Career <span>Club</span></h3>
+        <span class="panel-badge badge-career">CARREIRA</span>
+      </div>
+
+      <div class="formation-bar">
+        <span class="btn-hint hint-l">L2</span>
+        <span class="formation-label">Trajetória · 4 anos+</span>
+        <span class="btn-hint hint-r">R2</span>
+      </div>
+
+      <div class="mini-field" data-field="career"></div>
+
+      <div class="field-footer">
+        <span class="mov-label">Movimentos<span class="mov-tag mov-ma">MA</span></span>
+      </div>
+
+      <div class="list-tabs">
+        <span class="btn-hint hint-l active">L1</span>
+        <span class="tab-label">Histórico Profissional</span>
+        <span class="btn-hint hint-r">R1</span>
+      </div>
+
+      <ul class="skill-list" data-list="2">
+        <li data-skill="disponivel" tabindex="-1">
+          <span class="player-num">1</span>
+          <span class="player-name">Trabalhando</span>
+          <span class="player-pos pos-gk">GOL</span>
+        </li>
+        <li data-skill="sebrae" tabindex="-1">
+          <span class="player-num">10</span>
+          <span class="player-name">Cast Group - Sebrae Nacional</span>
+          <span class="player-pos pos-mf">MLC</span>
+        </li>
+        <li data-skill="visyon" tabindex="-1">
+          <span class="player-num">7</span>
+          <span class="player-name">Visyon Digital</span>
+          <span class="player-pos pos-mf">MLE</span>
+        </li>
+        <li data-skill="agcom" tabindex="-1">
+          <span class="player-num">11</span>
+          <span class="player-name">AGCOM Tecnologia</span>
+          <span class="player-pos pos-mf">MLD</span>
+        </li>
+        <li data-skill="posgrad" tabindex="-1">
+          <span class="player-num">5</span>
+          <span class="player-name">Pós em UX/UI</span>
+          <span class="player-pos pos-cb">ZAC</span>
+        </li>
+        <li data-skill="design" tabindex="-1">
+          <span class="player-num">8</span>
+          <span class="player-name">Design Tools</span>
+          <span class="player-pos pos-cb">ZAC</span>
+        </li>
+        <li data-skill="softskills" tabindex="-1">
+          <span class="player-num">6</span>
+          <span class="player-name">Soft Skills</span>
+          <span class="player-pos pos-lb">LE</span>
+        </li>
+        <li data-skill="projetos" tabindex="-1">
+          <span class="player-num">9</span>
+          <span class="player-name">Projetos</span>
+          <span class="player-pos pos-cf">CA</span>
+        </li>
+        <li data-skill="contato" tabindex="-1">
+          <span class="player-num">4</span>
+          <span class="player-name">Contato</span>
+          <span class="player-pos pos-cf">CA</span>
+        </li>
+      </ul>
+
+      <div class="panel-cursor">&#9654;</div>
+    </section>
+
+  </main>
+
+  <!-- =====================  NAV MOBILE  ===================== -->
+  <nav class="mobile-nav" aria-label="Navegar entre painéis">
+    <button class="mnav-btn" data-mnav="0"><span>◀</span></button>
+    <div class="mnav-dots">
+      <span class="dot active" data-dot="0"></span>
+      <span class="dot" data-dot="1"></span>
+      <span class="dot" data-dot="2"></span>
+    </div>
+    <button class="mnav-btn" data-mnav="1"><span>▶</span></button>
+  </nav>
+
+  <!-- =====================  FOOTER  ===================== -->
+  <footer class="bottom-bar">
+    <div class="btn-row">
+      <button class="ps-btn" data-action="projetos" aria-label="Ver Projetos">
+        <span class="ps-icon icon-x">✕</span>
+        <span class="ps-label">Ver Projetos</span>
+      </button>
+      <button class="ps-btn" data-action="linkedin" aria-label="LinkedIn">
+        <span class="ps-icon icon-o">◯</span>
+        <span class="ps-label">LinkedIn</span>
+      </button>
+      <button class="ps-btn" data-action="github" aria-label="GitHub">
+        <span class="ps-icon icon-t">△</span>
+        <span class="ps-label">GitHub</span>
+      </button>
+      <button class="ps-btn" data-action="contato" aria-label="Contato">
+        <span class="ps-icon icon-s">□</span>
+        <span class="ps-label">Contato</span>
+      </button>
+      <button class="ps-btn ps-btn-alt" data-action="pdf" aria-label="Baixar CV PDF">
+        <span class="ps-icon icon-dl">⬇</span>
+        <span class="ps-label">Baixar CV PDF</span>
+      </button>
+    </div>
+    <div class="help-row">
+      <span><kbd>↑↓←→</kbd> navegar</span>
+      <span><kbd>ENTER</kbd> selecionar</span>
+      <span><kbd>ESC</kbd> voltar</span>
+    </div>
+  </footer>
+
+  <!-- =====================  MODAL  ===================== -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-topbar">
+        <span class="modal-title" id="modalTitle">CARD DO JOGADOR</span>
+        <button class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footbar">
+        <span><kbd>ENTER</kbd> confirmar</span>
+        <span><kbd>ESC</kbd> voltar</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================  TOAST / HUD  ===================== -->
+  <div class="hud-toast" id="hudToast" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
